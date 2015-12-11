@@ -2,7 +2,7 @@ Welcome to the playpen wiki!
 
 h2. Getting started with GitHub
 
-*Note* Learn basic git first "here":www.github.com
+*Note* Learn basic git first "here":https://try.github.io/levels/1/challenges/1
 
 
 h5. 1. clone a repo from GitHub
