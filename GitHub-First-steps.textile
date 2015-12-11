@@ -1,0 +1,88 @@
+Welcome to the playpen wiki!
+
+h2. Getting started with GitHub
+
+*Note* Learn basic git first "here":www.github.com
+
+
+h5. 1. clone a repo from GitHub
+ 
+in lay man terms Copy a folder with/without any content from a remote server into a local machine (mac/Linux/PC). To do this, go to a folder in your machine... and type 
+
+bc. git clone https://github.com/data2sense/playpen.git
+
+This will create a new folder called playpen. Going into that folder you will find a README.md text file. You can open it any text editor and read it. It may not contain much.
+
+h5. 2. Test if everything works okay.
+
+bc. edit the file to change the content. use any editor vi/nana/notepad
+save the file
+in the folder where the file is, issue following commands
+git add -v .
+git commit -m "make test changes"
+git push origin master
+
+If all that is successful, you are able to access the remote repo (GitHub repo) clone it, edit it, commit it back to the remote. Great Job. If you could not do any of these, please head to this page to troubleshoot. 
+
+h5. 3. Add new files, edit existing files and stage them. 
+
+bc. mkdir assignment1
+copy index.html and stylesheet.css into this playpen/assignment1 folder
+git add -v .
+- Commit the staged files
+git commit -m "some message here"
+
+h5. 4. Push the data to remote server
+
+Now the files are commited, next step is to push them to remote server (GitHub). To know if this is configured properly, try the following command.
+
+bc. git remote -v
+You will probably see
+origin	https://github.com/data2sense/playpen.git (fetch)
+origin	https://github.com/data2sense/playpen.git (push)
+
+Now, push 
+
+bc. git push origin master
+
+h5. 5. See if it is in the remote server.
+visit https://github.com/data2sense/playpen
+
+h5. 6. Clone it another teammate's computer
+
+Now is the cool part. Now, go to Anish's computer, and do 
+
+bc. git clone https://github.com/data2sense/playpen.git
+Voila. You will have the entire repo with newly added files. 
+
+- Anish: Make changes in index.html. Gowthami: make changes in CSS file, while staying in your respective computers.
+
+h5. 7. Both issue the following on your own computers
+
+bc. git add .
+git commit -m "some other message"
+
+h5. 8. Gowthami: only you push the code 
+
+bc. git push origin master
+
+h5. 9. Anish: Now you push the code
+
+bc. git push origin master
+
+Read the message from git. You might be asked to pull first. The remote server now is different from what you cloned it from first, right?. Because when you cloned it did not have the Gowthami's new commits. But, Now it should have Gowthami's edits. So, a good idea for Anish is to pull those gowthami's changes first into local computer.....merge them....and then push Anish's own changes to the remote. Note, you do NOT want to merge the data *in* the REMOTE server. You do it locally and push the merged data back to remote.
+
+so, anish must do
+
+bc. git pull master origin
+git push master origin
+
+h5. 10. Visit the remote server to browse the files. Look around to see whats been tracked.
+
+h5. 11. Now both of you type 
+
+bc. git status
+
+Notice you will get different messages. Can you read and understand why? And Gowthami must do something to make it look like messages for Anish. Can you find out what?
+
+*Note:* Its time to add Git to your CV.
