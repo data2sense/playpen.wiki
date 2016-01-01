@@ -30,10 +30,10 @@ Virtualenv helps you create an isolated environment for python. So, that you can
 
 - make a common place for PYthon VIRtual ENVironments
 
-bc.
-
+{code}
 mkdir ~/pyvirenvs
 cd ~/pyvirenvs
+{code}
 
 - setup a new virtual envs
 -- You need to pick a nake for the pyvirenv. I always use the same name as the application. for example playpen. 
