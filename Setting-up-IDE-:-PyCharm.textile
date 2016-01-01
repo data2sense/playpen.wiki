@@ -18,24 +18,27 @@ https://www.jetbrains.com/pycharm/download/#section=windows
 start using the 1 month free trial or use the credentials below.
 
 JetBrains Product Pack for Students 
-{code}
+
+bc.
 License ID: *******
 Licensed to: Firstname Lastname
 License Restriction: For educational use only
-{code}
 
 h2. Install Virtualenv
 
 Virtualenv helps you create an isolated environment for python. So, that you can install specific modules into this isolated environment without affecting default system/global installation of python and its libraries. I keep all my python virtualenv(s) in one place.......i suggest you do that too
 
 - make a common place for PYthon VIRtual ENVironments
-{code}
+
+bc.
+
 mkdir ~/pyvirenvs
 cd ~/pyvirenvs
-{code}
+
 - setup a new virtual envs
 -- You need to pick a nake for the pyvirenv. I always use the same name as the application. for example playpen. 
-{code}
+
+bc.
 virtualenv playpen
-{code}
+
 -- This would have created a new folder called playpen and added a lot of stuff inside. It now bundled the system python and other essential libraries installed it within this folder. Now, you can add more python libs into this without evertoucing system python or libs. You can create hundreds on them. Super cool. huh?
